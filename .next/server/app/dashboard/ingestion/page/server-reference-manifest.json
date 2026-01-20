@@ -1,0 +1,20 @@
+{
+  "node": {
+    "40285672cac4418af878f1e3df5d47ccc3232ccf2d": {
+      "workers": {
+        "app/dashboard/ingestion/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/ingestion/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "runDataAnalysis",
+          "filename": "src/lib/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/ingestion/page": "action-browser"
+      },
+      "exportedName": "runDataAnalysis",
+      "filename": "src/lib/actions.ts"
+    }
+  },
+  "edge": {}
+}

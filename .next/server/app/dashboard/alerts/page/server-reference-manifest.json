@@ -1,0 +1,35 @@
+{
+  "node": {
+    "40cb048c800c9a1b7857a920d697a3a14651ccdb59": {
+      "workers": {
+        "app/dashboard/alerts/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/alerts/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getAlertSummary",
+          "filename": "src/lib/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/alerts/page": "action-browser"
+      },
+      "exportedName": "getAlertSummary",
+      "filename": "src/lib/actions.ts"
+    },
+    "40c49da47149a99ded596ab60ee53ef588030f1b4a": {
+      "workers": {
+        "app/dashboard/alerts/page": {
+          "moduleId": "[project]/.next-internal/server/app/dashboard/alerts/page/actions.js { ACTIONS_MODULE0 => \"[project]/src/lib/actions.ts [app-rsc] (ecmascript)\" } [app-rsc] (server actions loader, ecmascript)",
+          "async": false,
+          "exportedName": "getAnomalyInterpretation",
+          "filename": "src/lib/actions.ts"
+        }
+      },
+      "layer": {
+        "app/dashboard/alerts/page": "action-browser"
+      },
+      "exportedName": "getAnomalyInterpretation",
+      "filename": "src/lib/actions.ts"
+    }
+  },
+  "edge": {}
+}
